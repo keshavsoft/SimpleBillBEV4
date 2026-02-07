@@ -1,0 +1,146 @@
+{
+    "tableName": "BillsTable",
+    "columns": [
+        {
+            "field": "BuyerName",
+            "title": "BuyerName",
+            "type": "text",
+            "isInput": false,
+            "isAutoFocus": true,
+            "WidthOptions": {
+                "inPx": 200
+            },
+            "defaultvalue": "Keshav",
+            "isDataList": true,
+            "dataListId": "MasterBuyers"
+        },
+        {
+            "field": "BuyerAddress",
+            "title": "BuyerAddress",
+            "type": "text",
+            "isInput": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "BuyerGST",
+            "title": "BuyerGST",
+            "type": "text",
+            "isInput": true,
+            "isAutoFocus": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "InvoiceNo",
+            "title": "InvoiceNo",
+            "type": "number",
+            "isInput": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "InvoiceDate",
+            "title": "InvoiceDate",
+            "isDate": true,
+            "type": "date",
+            "WidthOptions": {
+                "inPx": 200
+            },
+            "defaultvalue": "today"
+        },
+        {
+            "field": "InvoiceStateCode",
+            "title": "InvoiceStateCode",
+            "defaultvalue": "37",
+            "isInput": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        }
+    ],
+    "data": [],
+    "Vertical": [
+        {
+            "field": "BuyerName",
+            "title": "BuyerName",
+            "type": "text",
+            "isInput": true,
+            "isAutoFocus": true,
+            "WidthOptions": {
+                "inPx": 200
+            },
+            "defaultvalue": "Keshav"
+        },
+        {
+            "field": "BuyerAddress",
+            "title": "BuyerAddress",
+            "type": "text",
+            "isInput": true,
+            "isAutoFocus": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "BuyerGST",
+            "title": "BuyerGST",
+            "type": "text",
+            "isInput": true,
+            "isAutoFocus": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "InvoiceNo",
+            "title": "InvoiceNo",
+            "type": "number",
+            "isInput": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "InvoiceDate",
+            "title": "InvoiceDate",
+            "isDate": true,
+            "type": "date",
+            "WidthOptions": {
+                "inPx": 200
+            },
+            "defaultvalue": "today"
+        },
+        {
+            "field": "InvoiceStateCode",
+            "title": "InvoiceStateCode",
+            "defaultvalue": "37",
+            "isInput": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        }
+    ],
+    "DataTableOptions": {
+        "Header": {
+            "autoFocus": "ItemName"
+        }
+    },
+    "Secured": {
+        "SubRoutes": [
+            "Read",
+            "Insert",
+            "Filter",
+            "Delete"
+        ]
+    },
+    "ForeignkeyTables": [
+        "ItemsTable"
+    ],
+    "DependantTables": [
+        "MasterBuyers"
+    ]
+}

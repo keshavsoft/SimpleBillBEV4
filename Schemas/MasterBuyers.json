@@ -1,0 +1,74 @@
+{
+    "tableName": "MasterBuyers",
+    "columns": [
+        {
+            "field": "BuyerName",
+            "title": "BuyerName",
+            "unique": true,
+            "type": "text",
+            "isInput": true,
+            "isAutoFocus": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "BuyerAddress",
+            "title": "BuyerAddress",
+            "unique": true,
+            "type": "text",
+            "isInput": true
+        },
+        {
+            "field": "Mobile",
+            "title": "Mobile",
+            "unique": false,
+            "type": "number",
+            "isNumber": true
+        }
+    ],
+    "data": [],
+    "Vertical": [
+        {
+            "field": "BuyerName",
+            "title": "BuyerName",
+            "unique": true,
+            "type": "text",
+            "isInput": true,
+            "isAutoFocus": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "BuyerAddress",
+            "title": "BuyerAddress",
+            "unique": true,
+            "type": "text",
+            "isInput": true
+        },
+        {
+            "field": "Mobile",
+            "title": "Mobile",
+            "unique": false,
+            "type": "number",
+            "isNumber": true
+        }
+    ],
+    "DataTableOptions": {
+        "Header": {
+            "autoFocus": "BuyerName"
+        }
+    },
+    "DefaultObjectToInsert": {
+        "Simple": {}
+    },
+    "Secured": {
+        "SubRoutes": [
+            "Read",
+            "Insert",
+            "Filter",
+            "Delete"
+        ]
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "Tables": [
+        "BillsTable",
+        "MasterItems",
+        "MasterBuyers",
+        "ItemsTable"
+    ]
+}

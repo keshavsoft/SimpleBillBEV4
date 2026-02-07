@@ -1,0 +1,4 @@
+POST http://localhost:3000/Api/SV1/MasterBuyers/Insert/AsIs
+Content-Type: application/json
+
+{Columns}

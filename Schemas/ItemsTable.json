@@ -1,0 +1,125 @@
+{
+    "tableName": "ItemsTable",
+    "columns": [
+        {
+            "field": "ItemName",
+            "title": "ItemName",
+            "unique": true,
+            "type": "text",
+            "isInput": false,
+            "isAutoFocus": true,
+            "WidthOptions": {
+                "inPx": 200
+            },
+            "isDataList": true,
+            "dataListId": "MasterItems"
+        },
+        {
+            "field": "ItemNameAlias",
+            "title": "ItemNameAlias",
+            "unique": true,
+            "type": "text",
+            "isInput": true,
+            "isAutoFocus": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "ItemCode",
+            "title": "ItemCode",
+            "unique": true,
+            "type": "text",
+            "isInput": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "Rate",
+            "title": "Rate",
+            "unique": false,
+            "type": "number",
+            "isNumber": true,
+            "ShowTotal":true
+        },
+        {
+            "field": "GstPercentage",
+            "title": "Gst %",
+            "unique": false,
+            "type": "number",
+            "isNumber": true,
+            "defaultvalue": 18
+        },
+        {
+            "field": "hsn",
+            "title": "hsn",
+            "unique": false,
+            "type": "number",
+            "isNumber": true
+        }
+    ],
+    "data": [],
+    "Vertical": [
+        {
+            "field": "ItemName",
+            "title": "ItemName",
+            "unique": true,
+            "type": "text",
+            "isInput": true,
+            "isAutoFocus": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "ItemCode",
+            "title": "ItemCode",
+            "unique": false,
+            "type": "text",
+            "isInput": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "Rate",
+            "title": "Rate",
+            "unique": false,
+            "type": "number",
+            "isNumber": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        },
+        {
+            "field": "GstPercentage",
+            "title": "Gst %",
+            "unique": false,
+            "type": "number",
+            "isNumber": true,
+            "WidthOptions": {
+                "inPx": 200
+            }
+        }
+    ],
+    "DataTableOptions": {
+        "Header": {
+            "autoFocus": "ItemName"
+        }
+    },
+    "Secured": {
+        "SubRoutes": [
+            "Read",
+            "Insert",
+            "Filter",
+            "Delete"
+        ]
+    },
+    "DependantTables": [
+        "MasterItems"
+    ],
+     "ForeignkeyTables": [
+        "BillsTable"
+    ]
+}
